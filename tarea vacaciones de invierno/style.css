@@ -1,0 +1,48 @@
+body {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(238, 243, 212);
+}
+
+#imagen {
+    padding: 20px;
+    max-width: 22%;
+}
+
+#description {
+    margin: 0 20%;
+    font-size: 20px;
+    padding: 20px;
+}
+
+#description2 {
+    margin: 0 20%;
+    font-size: 20px;
+    padding: 20px;
+}
+
+#titulo {
+    padding-top: 20px;
+}
+
+#creditos {
+    padding-top: 60px;
+    font-style: italic;
+}
+
+.botones-control input{
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: rgb(57, 182, 57);
+    border : none;
+    border-radius: 15px;
+    color:aliceblue;
+    font-size: 16px;
+    cursor: pointer;
+    transition-duration: 0.5s;
+}
+
+.botones-control input:hover{
+    background-color: rgb(46, 141, 46) ;
+}
